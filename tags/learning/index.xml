@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Learning on 歪</title><link>https://localhost:1313/tags/learning/</link><description>Recent content in Learning on 歪</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>© 2026 小叉</copyright><atom:link href="https://localhost:1313/tags/learning/index.xml" rel="self" type="application/rss+xml"/><item><title>JAVA从0开始学习</title><link>https://localhost:1313/docs/java-learning/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://localhost:1313/docs/java-learning/</guid><description>&lt;div class="lead text-neutral-500 dark:text-neutral-400 !mb-9 text-xl"&gt;
+ 这也是我的第一篇博客。
+同时也是在学习怎么把它写美观的。
+&lt;/div&gt;
+
+
+&lt;h2 class="relative group"&gt;JAVA安装及环境配置等前置步骤
+ &lt;div id="java安装及环境配置等前置步骤" class="anchor"&gt;&lt;/div&gt;
+ 
+ &lt;span
+ class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none"&gt;
+ &lt;a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#java%e5%ae%89%e8%a3%85%e5%8f%8a%e7%8e%af%e5%a2%83%e9%85%8d%e7%bd%ae%e7%ad%89%e5%89%8d%e7%bd%ae%e6%ad%a5%e9%aa%a4" aria-label="锚点"&gt;#&lt;/a&gt;
+ &lt;/span&gt;
+ 
+&lt;/h2&gt;
+&lt;p&gt;在 &lt;code&gt;大数据处理平台&lt;/code&gt; 课上有了解过JAVA及Linux系统上的基本操作。但是没有系统学过（课程安排不合理！）。这个假期补充学习一下。&lt;/p&gt;</description></item></channel></rss>
